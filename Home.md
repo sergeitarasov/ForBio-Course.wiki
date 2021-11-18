@@ -19,8 +19,8 @@ statistical modeling selection criteria (AIC).
 
 **Instruction:**
 1. Simulate tree.
-2. Simulate character evolution on the tree under $M_0$ (asymmetric model).
-3. Fit two models to data ($M_0$: asymmetric and $M_1$: symmetric). Reconstruct ancestral states.
+2. Simulate character evolution on the tree under `M0` (asymmetric model).
+3. Fit two models to data (`M0`: asymmetric and `M1`: symmetric). Reconstruct ancestral states.
 4. Compare models using AIC.
 
 
@@ -61,7 +61,7 @@ plot(hist)
 For running inference one needs a tree, pre-specified parametrization of rate matrix, and data (=characyter). The inference returns rates
 of character evolution ($Q$) and character state probabilities at tree nodes.
 
-## Inference using Symmetrical Model $M_1$
+## Inference using Symmetrical Model `M1`
 ```{r}
 # one-rate symmetrical model
 Q.Sym <- matrix(
@@ -86,7 +86,7 @@ plotRECON(tree, Recon_Q.Sim$states, piecolors=c('black', 'red'), title="1-rate M
 ```
 
 
-##  Inference using Asymmetrical Model ($M_0$)
+##  Inference using Asymmetrical Model (`M0`)
 
 ```{r}
 # 2-rate symmetrical model
@@ -129,7 +129,7 @@ Recon_Q.Sim$AIC-Recon_Q.Asim$AIC
 
 ##   Ex. 1: Answer the Questions 
 
-1. Which model performs better, $M_0$ or $M_1$?
+1. Which model performs better, `M0` or `M1`?
 2. Does model choice affect the reconstructed state probabilities? How we can assess it?
 3. Run the same simulations with varying number of tips, for example, pbtree(n=10, ...), pbtree(n=500, ...), .... 
 How does number of data points affect inference?
@@ -144,8 +144,8 @@ How does number of data points affect inference?
 
 **Instruction:**
 1. Simulate tree.
-2. Simulate character evolution on the tree under the correlated model $M_0$.
-3. Fit two models to data ($M_0$: correlated and $M_1$: uncorrelated).
+2. Simulate character evolution on the tree under the correlated model `M0`.
+3. Fit two models to data (`M0`: correlated and `M1`: uncorrelated).
 4. Compare models using AIC.
 
 For this exercise you need to source some precooked functions from the file `SMM_functions.R`; they are used for constructing amalgamated reate matrices. Copy this file from GitHub to you working directory and execute the code below.
@@ -191,7 +191,7 @@ Q.cor
 
 
 
-## 2. Simulate character evolution on the tree under the correlated model $M_0$.
+## 2. Simulate character evolution on the tree under the correlated model `M0`.
 
 ```{r}
 tree<-pbtree(n=100, scale=200)
@@ -201,7 +201,7 @@ plot(sim.h)
 
 
                                                           
-## 3. Fit two models to data ($M_0$: correlated and $M_1$: uncorrelated).
+## 3. Fit two models to data (`M0`: correlated and `M1`: uncorrelated).
 
 Let's first construct rate matrices that we will use for the ML inference
 ```{r}
