@@ -37,7 +37,7 @@ plot(tree)
 
 ## 2. Simulate character evolution on the tree under asymmetric model.
 
-For simulation character evolution you need a tree and rate matrix $Q$.
+For simulation character evolution you need a tree and rate matrix Q.
 
 ```{r}
 # make rate matrix Q
@@ -59,7 +59,7 @@ plot(hist)
 ## 3. Fit two models to data. Reconstruct ancestral states. 
 
 For running inference one needs a tree, pre-specified parametrization of rate matrix, and data (=characyter). The inference returns rates
-of character evolution ($Q$) and character state probabilities at tree nodes.
+of character evolution (Q) and character state probabilities at tree nodes.
 
 ## Inference using Symmetrical Model `M1`
 ```{r}
