@@ -140,7 +140,7 @@ How does number of data points affect inference?
 # Exercise 2. Testing Correlated Character Evolution
 
 
-**Aim:** Test if character evolution is (un)correlated using AIC.
+**Aim:** Testing if two characters are subject to correlated using AIC.
 
 **Instruction:**
 1. Simulate tree.
@@ -148,7 +148,7 @@ How does number of data points affect inference?
 3. Fit two models to data (`M0`: correlated and `M1`: uncorrelated).
 4. Compare models using AIC.
 
-For this exercise you need to source some precooked functions from the file `SMM_functions.R`; they are used for constructing amalgamated reate matrices. Copy this file from GitHub to you working directory and execute the code below.
+For this exercise you need to source some precooked functions from the file `SMM_functions.R`; they are used for constructing amalgamated reate matrices. Copy this file from GitHub ([this link](https://github.com/sergeitarasov/ForBion-Course_2021/tree/main/R)) to you working directory and execute the code below.
 
 ```{r}
 # useful functions 
