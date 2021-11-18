@@ -1,5 +1,7 @@
 Welcome to the ForBio Course wiki for modeing discrete traits!
 
+This tutorial offers two Exercises that demonstrate ancestral state reconstruction and model comparison.
+
 To run the exercise you need to have [R](https://www.r-project.org/) and [RStudio](https://www.rstudio.com/) preinstalled.
 Also, instal the required packages by running the following code from within Rstudio:
 
