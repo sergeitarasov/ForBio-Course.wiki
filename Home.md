@@ -157,17 +157,7 @@ source("SMM_functions.R")
 
 
 
-## 1. Simulate tree.
-
-
-```{r}
-tree<-pbtree(n=100, scale=200)
-sim.h<-sim.history(tree, Q.cor, nsim=1, anc=setNames(c(1, 0, 0, 0), colnames(Q.cor) ) )
-plot(sim.h)
-```
-
-
-## 2. Simulate character evolution on the tree under the correlated model `M0`.
+## 1. Simulate character evolution on the tree under the correlated model `M0`.
 
 Let's make a correlated character where tail color evolution is correlated with tail shape (long, short)
 
@@ -199,7 +189,14 @@ diag(Q.cor) <- -rowSums(Q.cor)
 Q.cor
 ```
 
+## 2. Simulate tree.
 
+
+```{r}
+tree<-pbtree(n=100, scale=200)
+sim.h<-sim.history(tree, Q.cor, nsim=1, anc=setNames(c(1, 0, 0, 0), colnames(Q.cor) ) )
+plot(sim.h)
+```
 
 
                                                           
