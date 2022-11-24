@@ -25,7 +25,7 @@ Compare models using AIC.
 Simulate tree using pure birth process
 
 ``` r
-tree<-pbtree(n=200, scale=100, b=1, d=0)
+tree<-pbtree(n=50, scale=100, b=1, d=0)
 plot(tree)
 ```
 
