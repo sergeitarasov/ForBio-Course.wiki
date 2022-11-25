@@ -390,7 +390,7 @@ M.corr
 
 ``` r
 # uncorrelated matrix
-taxa <- cbind(hist$tip.label, sim.h$states)
+taxa <- cbind(sim.h$tip.label, sim.h$states)
 out.equal <- rayDISC(sim.h, taxa, rate.mat=M.equal, node.states="marginal", model="ARD", root.p="maddfitz")
 ```
 
