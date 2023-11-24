@@ -96,7 +96,7 @@ Q.Sym
 ``` r
 # Inference
 taxa <- cbind(hist$tip.label, hist$states)
-Recon_Q.Sim <- rayDISC(hist, taxa, rate.mat=Q.Sym, node.states="marginal", 
+Recon_Q.Sim <- rayDISC(tree, taxa, rate.mat=Q.Sym, node.states="marginal", 
         model="ARD", root.p="maddfitz")
 ```
 
@@ -127,7 +127,7 @@ print(Recon_Q.Sim)
 Plot ANS
 
 ``` r
-plotRECON(tree, Recon_Q.Sim$states, piecolors=c('black', 'red'), title="1-rate Model")
+plotRECON(tree, Recon_Q.Sim$states, piecolors=c('black', 'red'), title="1-rate Model", pie.cex=0.5)
 ```
 
 ![](ANCE_Recon_files/figure-markdown_github/unnamed-chunk-7-1.png)
@@ -151,7 +151,7 @@ Q.Asym
 ``` r
 # Inference
 taxa <- cbind(hist$tip.label, hist$states)
-Recon_Q.Asim <- rayDISC(hist, taxa, rate.mat=Q.Asym, node.states="marginal", 
+Recon_Q.Asim <- rayDISC(tree, taxa, rate.mat=Q.Asym, node.states="marginal", 
                        model="ARD", root.p="maddfitz")
 ```
 
@@ -181,7 +181,7 @@ print(Recon_Q.Asim)
 
 ``` r
 # plot ANS
-plotRECON(tree, Recon_Q.Asim$states, piecolors=c('black', 'red'), title="1-rate Model")
+plotRECON(tree, Recon_Q.Asim$states, piecolors=c('black', 'red'), title="1-rate Model", pie.cex=0.5)
 ```
 
 ![](ANCE_Recon_files/figure-markdown_github/unnamed-chunk-8-1.png)
@@ -391,7 +391,7 @@ M.corr
 ``` r
 # uncorrelated matrix
 taxa <- cbind(sim.h$tip.label, sim.h$states)
-out.equal <- rayDISC(sim.h, taxa, rate.mat=M.equal, node.states="marginal", model="ARD", root.p="maddfitz")
+out.equal <- rayDISC(tree, taxa, rate.mat=M.equal, node.states="marginal", model="ARD", root.p="maddfitz")
 ```
 
     ## State distribution in data:
@@ -403,7 +403,7 @@ out.equal <- rayDISC(sim.h, taxa, rate.mat=M.equal, node.states="marginal", mode
 
 ``` r
 # correlated matrix
-out.corr <- rayDISC(sim.h, taxa, rate.mat=M.corr, node.states="marginal", model="ARD", root.p="maddfitz")
+out.corr <- rayDISC(tree, taxa, rate.mat=M.corr, node.states="marginal", model="ARD", root.p="maddfitz")
 ```
 
     ## State distribution in data:
